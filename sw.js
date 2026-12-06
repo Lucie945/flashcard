@@ -1,4 +1,4 @@
-const CACHE_NAME = "flashcard-20261125124425";
+const CACHE_NAME = "flashcard-20261206193225";
 const ASSET_LIST = "./offline-assets.json";
 
 self.addEventListener("install", event => {
